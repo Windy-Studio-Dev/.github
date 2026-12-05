@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Windy-Xiaofei/WindyWebsite/main/assets/icon.png" width="110" alt="WindyStudio Logo">
+<img src="https://raw.githubusercontent.com/Windy-Studio-Dev/WindyWebsite/main/assets/icon.png" width="110" alt="WindyStudio Logo">
 
 # WindyStudio · 龙卷风工作室
 
 **Tiny ideas, Big winds.**
 
-[![Website](https://img.shields.io/badge/Website-WindyWebsite-2f6fed?style=flat-square&logo=cloudflarepages&logoColor=white)](https://windywebsite.pages.dev)
+[![Website](https://img.shields.io/badge/Website-WindyWebsite-2f6fed?style=flat-square&logo=cloudflarepages&logoColor=white)](https://windybbs.dpdns.org)
 [![Blog](https://img.shields.io/badge/Blog-WindyBlog-7c3aed?style=flat-square&logo=hexo&logoColor=white)](https://windybbs.dpdns.org)
 [![GitHub](https://img.shields.io/badge/GitHub-Windy--Studio--Dev-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Windy-Studio-Dev)
 
@@ -26,23 +26,23 @@
 
 ## 开源项目
 
-项目代码托管于创始人的个人账号：
+项目代码统一托管于工作室组织：
 
 | 项目 | 语言 | 简介 |
 |:-----|:-----|:-----|
-| [EasyDroid](https://github.com/Windy-Xiaofei/EasyDroid) | Rust | 开源安卓模拟器（QEMU / Rust / Tauri） |
-| [WindyAOSP](https://github.com/Windy-Xiaofei/WindyAOSP) | AOSP | 实验性 AOSP 安卓系统项目 |
-| [GIONEE-Phoenix](https://github.com/Windy-Xiaofei/GIONEE-Phoenix) | Makefile | 让金立 MT6735 手机运行 LineageOS |
-| [GIONEE-GN3002-Mainline](https://github.com/Windy-Xiaofei/GIONEE-GN3002-Mainline) | Shell | GN3002 主线上游 lk2nd 移植 |
-| [readboy-g35s-lk2nd](https://github.com/Windy-Xiaofei/readboy-g35s-lk2nd) | Python | 读书郎 G35S 主线上游 lk2nd 移植 |
-| [ShittimCraft](https://github.com/Windy-Xiaofei/ShittimCraft) | C# | BepInEx / IL2CPP Unity 游戏模组 |
+| [EasyDroid](https://github.com/Windy-Studio-Dev/EasyDroid) | Rust | 开源安卓模拟器（QEMU / Rust / Tauri） |
+| [WindyAOSP](https://github.com/Windy-Studio-Dev/WindyAOSP) | AOSP | 实验性 AOSP 安卓系统项目 |
+| [GIONEE-Phoenix](https://github.com/Windy-Studio-Dev/GIONEE-Phoenix) | Makefile | 让金立 MT6735 手机运行 LineageOS |
+| [GIONEE-GN3002-Mainline](https://github.com/Windy-Studio-Dev/GIONEE-GN3002-Mainline) | Shell | GN3002 主线上游 lk2nd 移植 |
+| [readboy-g35s-lk2nd](https://github.com/Windy-Studio-Dev/readboy-g35s-lk2nd) | Python | 读书郎 G35S 主线上游 lk2nd 移植 |
+| [ShittimCraft](https://github.com/Windy-Studio-Dev/ShittimCraft) | C# | BepInEx / IL2CPP Unity 游戏模组 |
 
 ## 内容归档
 
-- [WindyBlog](https://github.com/Windy-Xiaofei/windyblog) —— 服务器信息与日常记录（已归档，新内容见网站）
-- [Xe-hero-exploits](https://github.com/Windy-Xiaofei/Xe-hero-exploits) —— Xe 腐竹的英雄事迹（已归档，新内容见网站）
+- [WindyBlog](https://github.com/Windy-Studio-Dev/windyblog) —— 服务器信息与日常记录（已归档，新内容见网站）
+- [Xe-hero-exploits](https://github.com/Windy-Studio-Dev/Xe-hero-exploits) —— Xe 腐竹的英雄事迹（已归档，新内容见网站）
 
-> 网站已整合两者：**<https://windywebsite.pages.dev>**
+> 网站已整合两者：**<https://windybbs.dpdns.org>**
 
 ## 成员
 
