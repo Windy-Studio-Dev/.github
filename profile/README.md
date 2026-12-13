@@ -32,7 +32,7 @@
 |:-----|:-----|:-----|
 | [EasyDroid](https://github.com/Windy-Studio-Dev/EasyDroid) | Rust | 开源安卓模拟器（QEMU / Rust / Tauri） |
 | [WindyDroid](https://github.com/Windy-Studio-Dev/WindyDroid) | Makefile | 实验性 AOSP 安卓系统项目（原 WindyAOSP） |
-| [xiaofei-tts](https://github.com/Windy-Studio-Dev/xiaofei-tts) | Python | Xiaofei 的 TTS 语音合成模型（建设中） |
+| [xiaofei-tts](https://github.com/Windy-Studio-Dev/xiaofei-tts) | Python | GPT-SoVITS + RVC 中英混杂音色训练（Girl / Boy 双音色） |
 | [GIONEE-Phoenix](https://github.com/Windy-Studio-Dev/GIONEE-Phoenix) | Makefile | 让金立 MT6735 手机运行 LineageOS |
 | [GIONEE-GN3002-Mainline](https://github.com/Windy-Studio-Dev/GIONEE-GN3002-Mainline) | Shell | GN3002 主线上游 lk2nd 移植 |
 | [readboy-g35s-lk2nd](https://github.com/Windy-Studio-Dev/readboy-g35s-lk2nd) | Python | 读书郎 G35S 主线上游 lk2nd 移植 |
